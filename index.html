@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Irma Susanti</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <!-- Supabase Client Library (BaaS Database Modern) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <!-- 1. Header & Navigasi -->
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Navigasi Utama">
+        <a href="#hero" class="brand">Irma Susanti</a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#skills">Keahlian</a></li>
+          <li><a href="#projects">Project</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Ganti tema" title="Ganti tema">
+            <i id="theme-icon" class="fa-solid fa-moon"></i>
+          </button>
+
+          <button id="mobile-toggle" class="mobile-toggle" type="button" aria-label="Buka menu">&#9776;</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section id="hero">
+      <div class="container">
+        <div class="grid-2">
+          <div class="hero-content">
+            <h1>Halo, saya Irma Susanti</h1>
+            <p>
+              Mahasiswa Sistem Informasi dengan minat pada pengembangan web, manajemen produk, dan kualitas perangkat lunak (QA).
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn">Lihat Project</a>
+              <a href="#contact" class="btn-link">Kirim Pesan &rarr;</a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <img src="assets/foto.jpeg" alt="Foto Profil Irma Susanti" width="300" height="300" class="portrait-img" loading="eager">          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Tentang Saya -->
+    <section id="about" class="section-alt">
+      <div class="container">
+        <h2>Tentang Saya</h2>
+        <div class="grid-2">
+          <div>
+            <p>
+              Saya adalah mahasiswa Sistem Informasi yang senang menyusun solusi digital terstruktur, mulai dari perancangan alur kebutuhan pengguna hingga implementasi antarmuka web dan pengelolaan data.
+            </p>
+            <p>
+              Website portofolio ini memadukan tata letak responsif, mode terang dan gelap bertema biru, serta formulir kontak yang terhubung dengan cloud database dan penyamaran email otomatis.
+            </p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:1.25rem;">
+            <div>
+              <strong style="display:block; font-size:0.8rem; color:var(--muted); text-transform:uppercase;">Program Studi</strong>
+              <span style="font-size:1.1rem; font-weight:600;">Sistem Informasi</span>
+            </div>
+            <div>
+              <strong style="display:block; font-size:0.8rem; color:var(--muted); text-transform:uppercase;">Minat &amp; Fokus</strong>
+              <span style="font-size:1.1rem; font-weight:600;">Product Management, QA &amp; Web Dev</span>
+            </div>
+            <div>
+              <strong style="display:block; font-size:0.8rem; color:var(--muted); text-transform:uppercase;">Domisili</strong>
+              <span style="font-size:1.1rem; font-weight:600;">Jakarta</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Keahlian & Perkakas -->
+    <section id="skills">
+      <div class="container">
+        <h2>Keahlian &amp; Perkakas</h2>
+        <div>
+          <div class="skill-row">
+            <strong>Web &amp; Programming</strong>
+            <span>HTML5, CSS3, JavaScript, Python, PHP, C++, serta pengelolaan basis data MySQL dan PostgreSQL.</span>
+          </div>
+          <div class="skill-row">
+            <strong>Product &amp; QA</strong>
+            <span>Analisis kebutuhan, penyusunan alur produk, pengujian fungsional, dan dokumentasi proyek.</span>
+          </div>
+          <div class="skill-row" style="margin-bottom:0;">
+            <strong>Tools &amp; Media</strong>
+            <span>VS Code, Git &amp; GitHub, Supabase, Canva, serta produksi konten visual dan presentasi.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Project Pilihan -->
+    <section id="projects" class="section-alt">
+      <div class="container">
+        <h2>Project Pilihan</h2>
+        <div>
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem; font-weight:700;">
+              <h3>Website Portofolio &amp; Guestbook</h3>
+              <span style="font-size:0.85rem; color:var(--muted); font-weight:400;">Web Development</span>
+            </div>
+            <p>
+              Portofolio pribadi bertema biru dengan dukungan mode terang/gelap, validasi input form, penyensoran email otomatis, dan penyimpanan pesan pengunjung.
+            </p>
+            <div style="margin-top:0.75rem;">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Supabase</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem; font-weight:700;">
+              <h3>Undangan Pernikahan Digital Berbasis Web</h3>
+              <span style="font-size:0.85rem; color:var(--muted); font-weight:400;">Web Project</span>
+            </div>
+            <p>
+              Halaman undangan digital interaktif dengan tata letak responsif, informasi acara yang jelas, dan pengalaman akses yang nyaman di ponsel maupun desktop.
+            </p>
+            <div style="margin-top:0.75rem;">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div style="display:flex; justify-content:space-between; margin-bottom:0.5rem; font-weight:700;">
+              <h3>Sistem &amp; Basis Data Akademik</h3>
+              <span style="font-size:0.85rem; color:var(--muted); font-weight:400;">Information Systems</span>
+            </div>
+            <p>
+              Perancangan struktur data, relasi tabel, dan alur aplikasi untuk mendukung pencatatan transaksi serta pengelolaan informasi secara rapi.
+            </p>
+            <div style="margin-top:0.75rem;">
+              <span class="tech-tag">Database</span>
+              <span class="tech-tag">System Flow</span>
+              <span class="tech-tag">Testing</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Kontak -->
+    <section id="contact">
+      <div class="container">
+        <h2>Kontak</h2>
+
+        <!-- Alert Notifikasi Interaktif -->
+        <div id="contact-alert" class="alert" style="display: none;" role="alert">
+          <span id="contact-alert-text"></span>
+          <button id="close-alert" class="alert-close" type="button" aria-label="Tutup notifikasi">&times;</button>
+        </div>
+
+        <div class="grid-2">
+          <!-- Formulir -->
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Contoh: Irma Susanti"
+                required
+                maxlength="100"
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email">Alamat Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nama@domain.com"
+                required
+                maxlength="100"
+              >
+            </div>
+
+            <div class="form-group">
+              <div style="display:flex; justify-content:space-between; align-items:baseline;">
+                <label for="message">Isi Pesan</label>
+                <span id="char-count" style="font-size:0.8rem; color:var(--muted);">0 / 1000</span>
+              </div>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tuliskan pesan atau tanggapan kamu..."
+                rows="4"
+                required
+                maxlength="1000"
+              ></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn" style="width:100%;">Kirim Pesan</button>
+          </form>
+
+          <!-- Daftar Pesan Pengunjung -->
+          <div id="guestbook">
+            <h3 style="margin-bottom:0.35rem;">Pesan Terbaru</h3>
+            <p style="font-size:0.85rem; margin-bottom:1.25rem;">
+              Terhubung ke database. Alamat email disamarkan demi privasi data.
+            </p>
+
+            <div class="message-list" id="message-list">
+              <p style="font-style:italic; color:var(--muted);">Memuat pesan...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. Footer -->
+  <footer class="site-footer section-alt">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <strong>Irma Susanti</strong> &mdash; Portofolio Pribadi
+        </div>
+        <div class="footer-links">
+          <a href="#about">Tentang</a>
+          <a href="#projects">Project</a>
+          <a href="#contact">Kontak</a>
+          <a href="#hero" style="text-decoration: underline;">Kembali ke Atas</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
